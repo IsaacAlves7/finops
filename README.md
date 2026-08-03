@@ -1,6 +1,6 @@
 > Versículo chave: "Consagre ao Senhor tudo o que você faz, e os seus planos serão bem-sucedidos." - Provérbios 16:3
 
-# 💹 FinOps
+# 🐂💹 FinOps
 O termo **FinOps** vem da junção de *Financial* e *Operations*. Ele descreve uma prática organizacional que busca otimizar e controlar os custos de infraestrutura em nuvem, criando colaboração entre times de engenharia, operações e finanças. À medida que empresas começaram a migrar suas aplicações para provedores de cloud como *Amazon Web Services*, *Microsoft* com o *Microsoft Azure*, ou *Google* com o *Google Cloud Platform*, os gastos com infraestrutura passaram a ser extremamente dinâmicos e difíceis de controlar. Diferente de datacenters tradicionais, onde havia investimento fixo em hardware, na nuvem o consumo é baseado em uso: processamento, armazenamento, tráfego de rede, bancos de dados gerenciados, entre muitos outros serviços.
 
 > *FinOps* e *Fintech* são dois conceitos ligados ao mundo financeiro e tecnológico, mas representam coisas bem diferentes. Um está relacionado à *gestão financeira de infraestrutura tecnológica*, especialmente na nuvem, enquanto o outro descreve *empresas e soluções tecnológicas voltadas para serviços financeiros*. 
@@ -210,6 +210,8 @@ Por exemplo, em um sistema financeiro sério, você não pode simplesmente apaga
 É justamente por isso que auditores de TI costumam olhar com atenção para sistemas financeiros. Um erro em um sistema de estoque pode causar transtorno operacional. Um erro em um sistema financeiro pode gerar prejuízos, fraudes, problemas contábeis ou até questões legais.
 
 Então, resumindo em uma frase: um sistema de gestão financeira é um software especializado em controlar, registrar, acompanhar e analisar o dinheiro de uma organização, enquanto um ERP utiliza esse sistema financeiro como uma das várias áreas integradas da empresa.
+
+# 🐻📉
 
 # Oracle NetSuite
 
