@@ -83,6 +83,10 @@ Gostaríamos de ver mais guias de negociação no mercado de ações.
   </tr>
 </table>
 
+<img width="720" height="1015" alt="Screenshot_20240807-182130_Instagram" src="https://github.com/user-attachments/assets/ef53a407-2c6d-4fff-b4cf-ed721d86cb46" />
+<img width="720" height="1600" alt="Screenshot_20240807-182127_Instagram" src="https://github.com/user-attachments/assets/2b3b1cd2-fca3-4665-abd3-cf58afb30d35" />
+<img width="720" height="1106" alt="Screenshot_20240807-201105_Instagram" src="https://github.com/user-attachments/assets/ffbc75b3-3bc1-42bc-9a78-d97c7928aabd" />
+
 **Payroll** é o nome informal para o relatório *Non-Farm Payroll* (NFP), divulgado toda primeira sexta-feira do mês pelo Bureau of Labor Statistics (BLS) dos Estados Unidos. Ele mede a variação líquida no número de empregos fora do setor agrícola na economia americana, agricultura é excluída por ser altamente sazonal e pouco representativa da saúde geral do mercado de trabalho.
 
 O relatório traz três números principais: a variação de empregos no mês (em milhares), a taxa de desemprego e o crescimento médio dos salários por hora. Os três movem o mercado, mas o primeiro costuma ser o gatilho mais imediato.
