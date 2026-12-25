@@ -1,7 +1,7 @@
 > Versículo chave: "Consagre ao Senhor tudo o que você faz, e os seus planos serão bem-sucedidos." - Provérbios 16:3
 
 <h1 align="center">🐂 FinOps 💹</h1>
-פיננסים ,金融 きんせい 
+פיננסים  金融 
 
 ---
 
