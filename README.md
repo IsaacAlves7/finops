@@ -228,8 +228,24 @@ A **amortização antecipada** segue outra lógica. Como regra, vale a pena quan
 - https://blog.tanukitrade.com/what-is-gamma-exposure-gex-and-why-traders-should-care-a4d2ae130056?source=post_page---read_next_recirc--8e7980bf7458----2---------------------baea3adb_4096_4421_9c5f_b0326047417c--------------
 - https://medium.com/@jsgastoniriartecabrera/building-a-multi-timeframe-trading-predictor-inspired-by-nobel-prize-physics-2024-50bd4ad7c6e2?source=post_page---read_next_recirc--8e7980bf7458----0---------------------baea3adb_4096_4421_9c5f_b0326047417c--------------
 
-# 🐻 Mercado de capitais e negociação de ativos
-Candlesticks e padrões de gráfico fazem parte da **análise técnica**, uma abordagem usada em **Finanças**, mais especificamente no estudo do **mercado de capitais** e da negociação de ativos.
+# 🐻 Análise técnica
+**Análise técnica** é o estudo do *histórico de preços e volumes* de um ativo (ações, moedas, criptomoedas, commodities) para estimar os movimentos mais prováveis e decidir quando comprar ou vender.
+
+Ela parte de três ideias: o preço já reflete as informações disponíveis, os preços tendem a se mover em tendências e certos comportamentos dos investidores se repetem.
+
+As ferramentas mais comuns são:
+
+- **Gráficos**, como o de candlesticks.
+- **Tendências**, de alta, de baixa ou lateral.
+- **Suporte e resistência**, faixas onde o preço costuma parar de cair ou de subir.
+- **Indicadores**, como médias móveis, IFR (RSI) e MACD.
+- **Volume**, usado para avaliar a força de um movimento.
+
+Por exemplo, se uma ação caiu várias vezes até perto de R$ 20 e voltou a subir, o analista chama essa região de suporte. Ele pode comprar ali e definir uma saída caso o preço caia abaixo dela, o que se chama *stop loss*.
+
+A diferença para a **análise fundamentalista** é a pergunta: a técnica se concentra em **quando** negociar, e a fundamentalista em **o que** vale a pena ter, olhando lucros, dívidas e perspectivas da empresa.
+
+A análise técnica trabalha com probabilidades, não com certezas, e sua capacidade de gerar ganhos consistentes é bastante debatida. Candlesticks e padrões de gráfico fazem parte da *análise técnica*, uma abordagem usada em **Finanças**, mais especificamente no estudo do **mercado de capitais** e da negociação de ativos.
 
 Ela estuda o comportamento de preço e volume para tentar identificar tendências e momentos de compra ou venda. O candlestick é só a forma de desenhar o preço, mostrando abertura, máxima, mínima e fechamento de um período. Os padrões (martelo, engolfo, ombro-cabeça-ombro, topo duplo) são interpretações desses desenhos.
 
