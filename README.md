@@ -2,9 +2,26 @@
 
 <h1 align="center">🐂 FinOps 💹</h1>
 
-O termo **FinOps** vem da junção de *Financial* e *Operations*. Ele descreve uma prática organizacional que busca otimizar e controlar os custos de infraestrutura em nuvem, criando colaboração entre times de engenharia, operações e finanças. À medida que empresas começaram a migrar suas aplicações para provedores de cloud como *Amazon Web Services*, *Microsoft* com o *Microsoft Azure*, ou *Google* com o *Google Cloud Platform*, os gastos com infraestrutura passaram a ser extremamente dinâmicos e difíceis de controlar. Diferente de datacenters tradicionais, onde havia investimento fixo em hardware, na nuvem o consumo é baseado em uso: processamento, armazenamento, tráfego de rede, bancos de dados gerenciados, entre muitos outros serviços.
+O termo **FinOps** vem da junção de *Financial* e *Operations*. Ele descreve uma prática organizacional que busca otimizar e controlar os custos de infraestrutura em nuvem, criando colaboração entre times de engenharia, operações e finanças.
 
 > *FinOps* e *Fintech* são dois conceitos ligados ao mundo financeiro e tecnológico, mas representam coisas bem diferentes. Um está relacionado à *gestão financeira de infraestrutura tecnológica*, especialmente na nuvem, enquanto o outro descreve *empresas e soluções tecnológicas voltadas para serviços financeiros*. 
+
+À medida que empresas começaram a migrar suas aplicações para provedores de cloud como *Amazon Web Services*, *Microsoft* com o *Microsoft Azure*, ou *Google* com o *Google Cloud Platform*, os gastos com infraestrutura passaram a ser extremamente dinâmicos e difíceis de controlar. Diferente de datacenters tradicionais, onde havia investimento fixo em hardware, na nuvem o consumo é baseado em uso: processamento, armazenamento, tráfego de rede, bancos de dados gerenciados, entre muitos outros serviços.
+
+E com a IA - Inteligência Artificial (LLMs, modelos de IA, Agentes de IA, etc) o problema se intensifica. A disciplina que trata disso é o FinOps, que junta engenharia, finanças e negócio para que quem decide a arquitetura também enxergue o custo dela.
+
+Com IA, além do hardware caro, o consumo é menos previsível. Em APIs você paga por token, e o mesmo recurso pode custar muito mais conforme o tamanho do prompt, o histórico enviado, o modelo escolhido e quantas chamadas um agente faz para concluir uma tarefa. Com GPU própria ou alugada, o vilão é a ociosidade: a máquina ligada cobra mesmo sem processar nada.
+
+As medidas que costumam dar resultado são:
+
+- Atribuir o custo: marcar recursos e chamadas por equipe, produto e funcionalidade. Sem isso, a fatura é só um número grande.
+- Medir por unidade de valor: custo por atendimento resolvido ou documento processado diz mais que o gasto total.
+- Usar o modelo adequado: tarefas simples vão para modelos menores, e os maiores ficam para o que exige mais.
+- Reduzir repetição: cache de prompts e respostas, contexto enxuto, RAG bem filtrado e processamento em lote quando não há pressa.
+- Impor limites: orçamentos, alertas, teto de tokens e de iterações para agentes.
+- Ajustar a capacidade: desligar o que está parado, fazer autoscaling e reservar apenas a carga estável.
+
+No fim, isso volta aos indicadores que vimos. Servidor próprio é principalmente CapEx, com depreciação, enquanto nuvem e API costumam ser OpEx variável, que pesa no EBITDA e na margem. Se o custo por cliente cresce junto com o uso e o preço é uma assinatura fixa, o usuário mais engajado pode acabar dando prejuízo. E na reforma tributária, vale conferir o crédito de IBS e CBS sobre esses serviços, inclusive os contratados do exterior.
 
 Nesse contexto surgiu o FinOps como uma disciplina que procura trazer transparência, governança e otimização de custos no uso da nuvem. O objetivo não é apenas reduzir gastos, mas também garantir que os recursos estejam sendo utilizados de maneira eficiente e alinhada com o valor gerado para o negócio. Times de engenharia passam a ter visibilidade sobre o custo das arquiteturas que constroem, enquanto equipes financeiras conseguem acompanhar o impacto econômico das decisões técnicas. 
 
