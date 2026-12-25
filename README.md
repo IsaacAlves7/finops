@@ -1,6 +1,9 @@
 > Versículo chave: "Consagre ao Senhor tudo o que você faz, e os seus planos serão bem-sucedidos." - Provérbios 16:3
 
 <h1 align="center">🐂 FinOps 💹</h1>
+פיננסים ,金融 きんせい 
+
+---
 
 O termo **FinOps** vem da junção de *Financial* e *Operations*. Ele descreve uma prática organizacional que busca otimizar e controlar os custos de infraestrutura em nuvem, criando colaboração entre times de engenharia, operações e finanças.
 
