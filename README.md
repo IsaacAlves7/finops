@@ -228,7 +228,19 @@ A **amortização antecipada** segue outra lógica. Como regra, vale a pena quan
 - https://blog.tanukitrade.com/what-is-gamma-exposure-gex-and-why-traders-should-care-a4d2ae130056?source=post_page---read_next_recirc--8e7980bf7458----2---------------------baea3adb_4096_4421_9c5f_b0326047417c--------------
 - https://medium.com/@jsgastoniriartecabrera/building-a-multi-timeframe-trading-predictor-inspired-by-nobel-prize-physics-2024-50bd4ad7c6e2?source=post_page---read_next_recirc--8e7980bf7458----0---------------------baea3adb_4096_4421_9c5f_b0326047417c--------------
 
-# 🐻📉
+# 🐻 Mercado de capitais e negociação de ativos
+Candlesticks e padrões de gráfico fazem parte da **análise técnica**, uma abordagem usada em **Finanças**, mais especificamente no estudo do **mercado de capitais** e da negociação de ativos.
+
+Ela estuda o comportamento de preço e volume para tentar identificar tendências e momentos de compra ou venda. O candlestick é só a forma de desenhar o preço, mostrando abertura, máxima, mínima e fechamento de um período. Os padrões (martelo, engolfo, ombro-cabeça-ombro, topo duplo) são interpretações desses desenhos.
+
+A relação com as outras áreas é esta:
+
+- **Contabilidade:** não entra nos gráficos. Ela fornece os balanços e demonstrações usados na **análise fundamentalista**, que inclui indicadores como ROE, margens e Dívida/EBITDA.
+- **Economia:** a **economia financeira** testa se esses padrões funcionam. A hipótese dos mercados eficientes questiona que preços passados permitam ganhos consistentes.
+- **Finanças comportamentais:** ajudam a explicar por que alguns padrões poderiam surgir, como efeito de manada, medo e excesso de confiança.
+
+A evidência sobre a eficácia da análise técnica é mista, e os custos de operação podem consumir os ganhos. Por isso, vale tratar um padrão como indício, nunca como previsão garantida.
+
 Preste atenção nesses padrões, eles vão te ajudar a bater sua meta
 
 <table>
