@@ -419,4 +419,4 @@ Ou seja, toda a estrutura de tabelas, registros financeiros, cadastros de alunos
 
 Se você estiver trabalhando com TOTVS RM no contexto de desenvolvimento, integração ou administração de banco de dados, posso te ajudar com mais detalhes específicos — por exemplo, estrutura de tabelas comuns, como fazer consultas nas tabelas do RM, ou como configurar conexões com o SQL Server.
 
-<img width="1378" height="2200" alt="cover" src="https://github.com/user-attachments/assets/c1f48082-dbed-4662-8e59-98b6e4add6af" />
+<img height="177" align="right" src="https://github.com/user-attachments/assets/c1f48082-dbed-4662-8e59-98b6e4add6af" />
