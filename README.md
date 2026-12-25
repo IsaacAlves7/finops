@@ -198,6 +198,26 @@ Isto é uma simulação didática, não uma recomendação contábil ou financei
   </tr>
 </table>
 
+Não há resposta única: pode aumentar ou diminuir o ROI, conforme os créditos que a empresa aproveita e quanto consegue repassar ao preço.
+
+No exemplo de serviços, **sem repasse** o lucro cai de R$ 890,50 para R$ 717,39. Com o mesmo investimento, o ROI cai cerca de 19%. **Com o preço ajustado**, e se as vendas não diminuírem, ele se mantém.
+
+**Tende a melhorar o ROI:**
+- muitas compras que geram crédito;
+- crédito sobre investimentos em máquinas e equipamentos;
+- poder de repassar preço;
+- menos custo para apurar tributos no longo prazo.
+
+**Tende a piorar o ROI:**
+- custo concentrado em folha, que não gera crédito;
+- preço que o cliente não aceita aumentar;
+- mais capital de giro por causa do split payment;
+- gastos para adaptar sistemas e processos durante a transição.
+
+A **amortização antecipada** segue outra lógica. Como regra, vale a pena quando o custo efetivo da dívida é maior que o retorno líquido que o mesmo dinheiro daria em outra aplicação, considerando o risco. Ela reduz juros e aumenta o lucro líquido, mas não faz o negócio em si render mais e pode deixar o caixa apertado.
+
+<img height="642" align="right" src="https://github.com/user-attachments/assets/db10abdd-3201-4af5-a3e2-2bc67155f507" />
+
 - https://wire.insiderfinance.io/machine-learning-for-quants-series-with-python-part-1-8e7980bf7458
 - https://medium.com/@simplifiedzone/mastering-financial-visualization-with-python-matplotlib-seaborn-c12875cd1fc5?source=post_page---author_recirc--8e7980bf7458----3---------------------e006964a_b3c1_41c9_82f8_9b60330358db--------------
 - https://wire.insiderfinance.io/from-charts-graphs-maps-to-dashboards-evaluating-the-50-best-python-data-visualization-tools-1d966e2420f0?source=post_page---author_recirc--8e7980bf7458----2---------------------e006964a_b3c1_41c9_82f8_9b60330358db-------------
@@ -208,8 +228,7 @@ Isto é uma simulação didática, não uma recomendação contábil ou financei
 - https://blog.tanukitrade.com/what-is-gamma-exposure-gex-and-why-traders-should-care-a4d2ae130056?source=post_page---read_next_recirc--8e7980bf7458----2---------------------baea3adb_4096_4421_9c5f_b0326047417c--------------
 - https://medium.com/@jsgastoniriartecabrera/building-a-multi-timeframe-trading-predictor-inspired-by-nobel-prize-physics-2024-50bd4ad7c6e2?source=post_page---read_next_recirc--8e7980bf7458----0---------------------baea3adb_4096_4421_9c5f_b0326047417c--------------
 
-<img width="500" height="642" alt="Captura de tela 2025-11-28 083915" src="https://github.com/user-attachments/assets/db10abdd-3201-4af5-a3e2-2bc67155f507" />
-
+# 🐻📉
 Preste atenção nesses padrões, eles vão te ajudar a bater sua meta
 
 <table>
@@ -372,8 +391,6 @@ Por exemplo, em um sistema financeiro sério, você não pode simplesmente apaga
 É justamente por isso que auditores de TI costumam olhar com atenção para sistemas financeiros. Um erro em um sistema de estoque pode causar transtorno operacional. Um erro em um sistema financeiro pode gerar prejuízos, fraudes, problemas contábeis ou até questões legais.
 
 Então, resumindo em uma frase: um sistema de gestão financeira é um software especializado em controlar, registrar, acompanhar e analisar o dinheiro de uma organização, enquanto um ERP utiliza esse sistema financeiro como uma das várias áreas integradas da empresa.
-
-# 🐻📉
 
 # Oracle NetSuite
 
