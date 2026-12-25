@@ -325,7 +325,7 @@ Por fim, o NFP nunca existe no vácuo. Em 2022 e 2023, por exemplo, o mercado re
   </tr>
 </table>
 
-# 🐺
+# 📈
 
 <img width="960" height="543" alt="490479344_1084094093735469_5986680071402128213_n" src="https://github.com/user-attachments/assets/ba23c2b0-daa0-469d-8755-42e7cff6f939" />
 
