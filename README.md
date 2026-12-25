@@ -19,12 +19,121 @@ Em empresas fintech modernas, inclusive, práticas de FinOps costumam ser muito 
 
 https://github.com/microsoft/qlib
 
+# ⚖️ Reforma tributária
+A **Reforma Tributária** é a mudança na forma como o Brasil cobra impostos, e quando se usa essa expressão hoje quase sempre se fala da reforma sobre o consumo, ou seja, dos tributos embutidos no preço de praticamente tudo o que você compra ou contrata. Ela foi aprovada pela Emenda Constitucional 132, em 2023, e vem sendo regulamentada desde então, principalmente pela Lei Complementar 214, de 2025. O problema que ela tenta resolver é antigo: o sistema atual tem vários tributos sobrepostos, cobrados por União, estados e municípios, cada um com regras próprias, exceções e brechas. Isso faz com que uma empresa gaste muito tempo só para descobrir quanto deve, gera disputas intermináveis na Justiça, incentiva estados a brigarem entre si oferecendo benefícios fiscais e faz o consumidor pagar imposto sem saber quanto.
+
+A solução escolhida foi substituir PIS, Cofins, IPI, ICMS e ISS por um modelo de imposto sobre valor agregado, parecido com o usado em muitos outros países. No caso brasileiro ele é dividido em dois: a CBS, que fica com o governo federal, e o IBS, que é compartilhado entre estados e municípios. A ideia do valor agregado é que cada empresa da cadeia pague apenas sobre o que acrescentou ao produto, descontando o que já foi recolhido nas etapas anteriores, o que evita a cobrança de imposto sobre imposto. Outra mudança importante é que a arrecadação passa a pertencer ao lugar onde o bem ou serviço é consumido, e não onde é produzido, o que tende a esvaziar a chamada guerra fiscal. Há ainda o Imposto Seletivo, uma cobrança extra sobre produtos considerados prejudiciais à saúde ou ao meio ambiente, como cigarros e bebidas alcoólicas.
+
+A reforma também trata alguns casos de forma diferente. Os itens da cesta básica nacional têm alíquota zero, áreas como saúde e educação contam com reduções, e famílias de baixa renda têm direito ao cashback, que devolve parte do imposto pago. Em tese, a mudança não foi desenhada para aumentar a arrecadação total sobre o consumo, mas isso não significa que nada mude no bolso: alguns produtos e serviços podem ficar mais caros e outros mais baratos, e cada exceção concedida a um setor empurra a alíquota geral um pouco para cima. Por isso o tamanho dessa alíquota e a quantidade de exceções continuam sendo pontos de crítica, assim como o custo de adaptação para as empresas.
+
+A transição é longa de propósito. O ano de 2026 serviu como teste, e a cobrança efetiva da CBS, que começaria em janeiro, foi transferida para 1º de março de 2027 por um acordo homologado no STF, que ainda depende da confirmação do plenário. Depois, entre 2029 e 2032, o ICMS e o ISS vão sendo substituídos aos poucos pelo IBS, até o sistema novo funcionar por completo em 2033.
+
+Vale saber que existe também a reforma sobre a renda, que é outra frente e mexe no Imposto de Renda. A mudança mais conhecida é a isenção para quem ganha até R$ 5 mil por mês, compensada em parte por uma tributação maior sobre rendas altas e dividendos. Resumindo em uma frase, a Reforma Tributária é a tentativa de tornar os impostos brasileiros mais simples e transparentes, com um resultado que só dará para avaliar de verdade à medida que a transição avançar.
+
+Na pesquisa da situação mais recente, das leis já sancionadas aos projetos ainda em tramitação. Reforma Tributária: situação em 24/12/2026
+
+**A principal novidade é desta semana:** a cobrança que começaria em 1º de janeiro foi adiada. Em 21/12, o ministro Toffoli homologou um acordo que transfere para 1º de março de 2027 a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo. Dino pediu destaque, o julgamento será reiniciado no plenário presencial e, até lá, a decisão continua valendo. Muito material publicado antes disso ainda fala em janeiro.
+
+O que a reforma faz? Ela troca cinco tributos sobre o consumo por um IVA dual, mais um imposto seletivo:
+
+| Novo | Substitui | Competência |
+|---|---|---|
+| CBS | PIS e Cofins | União |
+| IBS | ICMS e ISS | Estados e municípios |
+| Imposto Seletivo | Assume parte do papel do IPI | União |
+
+Os princípios centrais são cobrança no destino, crédito amplo (fim do "imposto sobre imposto"), cesta básica nacional com alíquota zero, reduções para alguns setores e cashback para famílias de baixa renda.
+
+Cronograma:
+
+- **2026:** ano de teste, com CBS a 0,9% e IBS a 0,1% destacados nas notas.
+- **Janeiro e fevereiro de 2027:** seguem PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS.
+- **1º de março de 2027:** começa a CBS, e PIS e Cofins saem.
+- **2029 a 2032:** ICMS e ISS são substituídos gradualmente pelo IBS.
+- **2033:** modelo novo completo.
+
+Alíquotas:
+
+- O Senado fixou em 10,5% a referência da CBS para 2027 (Resolução nº 61). Com o desconto de 0,1 ponto, a alíquota efetiva será 10,4%.
+- A soma de IBS e CBS no modelo completo ainda é só estimativa: 27,91%, não vinculante.
+
+Leis e normas em vigor:
+
+- **EC 132/2023:** criou a reforma.
+- **LC 214/2025:** institui IBS, CBS e Imposto Seletivo.
+- **LC 227/2026:** disciplina o Comitê Gestor do IBS.
+- **Decreto 12.955/2026 e Resolução CGIBS 6/2026:** regulamentos da CBS e do IBS, revisados em dezembro pelo Decreto 13.194 e pela Resolução CGIBS 23.
+- **Lei 15.588/2026:** pacote fiscal que incorporou o Imposto Seletivo previsto na MP 1.399. A mesma lei cria a Cide-Digital de 5% sobre big techs, eleva a CSLL dos bancos e passa a tributar em 5% novas emissões de LCI, LCA, CRI e CRA.
+
+Imposto de Renda (a reforma da renda):
+
+A **Lei 15.270/2025**, em vigor desde 2026, isenta quem ganha até R$ 5 mil por mês e reduz o imposto até R$ 7.350. Em contrapartida, criou um imposto mínimo para rendas acima de R$ 600 mil por ano e retenção de 10% sobre dividendos acima de R$ 50 mil mensais por empresa pagadora.
+
+O que ainda está pendente:
+
+- **STF:** falta o plenário confirmar ou não o adiamento.
+- **Imposto Seletivo a partir de 2028:** o governo tem até 31 de maio de 2027 para enviar o projeto de lei com as alíquotas.
+- **Alíquotas do IBS:** o Senado ainda definirá as da fase de substituição, a partir de 2029.
+- **Split payment** (separação automática do imposto no pagamento): deve começar de forma gradual e facultativa entre empresas, sem data para se tornar obrigatório.
+- **Projetos no Congresso:** um levantamento feito durante o ano eleitoral apontou 50 projetos, cerca de 70% sobre o Imposto Seletivo e o restante buscando novas exceções. Não conferi a situação atual de cada um.
+- **PEC para adiar para 2028:** a deputada Any Ortiz propôs levar a cobrança definitiva para 2028. Não encontrei sinal de que tenha avançado.
+
+Contexto político: Com a reeleição de Lula, a hipótese de o novo governo rever a reforma, defendida na campanha adversária, perdeu força. Mudar as regras centrais exigiria aprovação do Congresso.
+
+Se você mantém sistemas fiscais: Revise as datas de virada que estejam fixas em 01/01/2027, de preferência tornando-as configuráveis. Acompanhe também as notas técnicas sobre o que emitir em janeiro e fevereiro.
+
 <table>
   <tr>
     <td><img width="466" height="586" alt="Captura de tela 2026-01-12 183717" src="https://github.com/user-attachments/assets/ae7b6c42-9173-4dca-9b56-3705dbf85cab" /></td>
     <td><img width="466" height="586" alt="Captura de tela 2026-01-12 183717" src="https://github.com/user-attachments/assets/f207302e-5669-4dda-b4ad-9cbc6afacf31" /></td>
   </tr>
 </table>
+
+Vou conferir as regras mais recentes dos três temas antes de detalhar.
+
+1. Simples Nacional: O Simples continua existindo, e em 2027 quem está nele tem dois caminhos para o IBS e a CBS:
+
+| Modelo | Como paga | Crédito para quem compra de você | Tende a fazer sentido |
+|---|---|---|---|
+| Tradicional | Tudo dentro do DAS | Limitado ao que foi recolhido no DAS | Venda ao consumidor final |
+| Híbrido | IBS e CBS fora do DAS, no regime regular | Integral | Venda para empresas que aproveitam crédito |
+
+No híbrido, você também se credita das suas compras, mas passa a ter mais obrigações e apuração mais complexa.
+
+**Os prazos:**
+- A opção para o primeiro semestre de 2027 encerrou em 30/10, e o cancelamento ia até 20 de dezembro, ou seja, também já passou.
+- A próxima janela vai de 1º a 31 de março de 2027, com efeito a partir de julho.
+
+Como o STF adiou a cobrança para março depois dessas opções, confirme com o contador como ficam janeiro e fevereiro.
+
+2. Regimes diferenciados e específicos: Os **diferenciados** reduzem a alíquota padrão (LC 214/2025):
+
+| Redução | Exemplos |
+|---|---|
+| 100% (alíquota zero) | Cesta básica nacional, hortícolas, frutas, ovos, alguns medicamentos |
+| 60% | Saúde, educação, medicamentos em geral, certos alimentos e produtos de higiene, insumos agropecuários, produções culturais |
+| 30% | Profissões intelectuais regulamentadas, como advogados, contadores e engenheiros |
+
+Serviços de software, em regra, **não** entram na redução de 30%.
+
+Já os **específicos** têm regra própria de cálculo: combustíveis (cobrança monofásica), serviços financeiros, planos de saúde, imóveis, cooperativas, bares, restaurantes, hotelaria e Sociedade Anônima do Futebol. A Zona Franca de Manaus também tem tratamento próprio.
+
+3. IBS e CBS na NF-e: O leiaute está na Nota Técnica 2025.002, e cada item ganha o grupo `IBSCBS`:
+
+- `CST` e `cClassTrib`: dizem como o item é tributado e definem as regras aplicáveis.
+- `vBC`: base de cálculo.
+- `gIBSUF` e `gIBSMun`: alíquota e valor do IBS estadual e municipal (0,05% cada em 2027).
+- `gCBS`: alíquota e valor da CBS.
+- Subgrupos de redução, diferimento e crédito presumido, quando couber.
+- O Imposto Seletivo vai em um grupo separado (`IS`), e os totais da nota também ganham campos.
+
+**Datas de obrigatoriedade:**
+- **Regime regular:** NF-e e NFC-e desde 03/08/2026.
+- **Simples Nacional:** 1º de janeiro de 2027 na NFS-e da maior parte dos serviços e 1º de março na NF-e e NFC-e.
+- **NFS-e de software e afins** (subitens como 1.03 e 1.05 da lista do ISS): 1º/3/2027 no regime regular.
+
+> [!Warning]
+> **Atenção ao implementar:** pela versão 1.60 da nota técnica, a falta do grupo não é barrada por validação em produção, mas continua obrigatória por lei. A rejeição pode não avisar que seu XML está errado, então valide em homologação. Não fixe alíquotas nem tabelas de `cClassTrib` no código, porque elas mudam.
 
 <table>
   <tr>
