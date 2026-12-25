@@ -143,6 +143,54 @@ Já os **específicos** têm regra própria de cálculo: combustíveis (cobranç
   </tr>
 </table>
 
+A reforma mexe principalmente em **receita líquida, custo líquido e caixa**, e daí o efeito se espalha pelos indicadores. O IBS e a CBS são calculados "por fora" e não são receita da empresa, e os créditos ficam mais amplos.
+
+Impacto nos indicadores:
+
+| Indicador | O que observar |
+|---|---|
+| Margens (bruta, EBITDA, operacional, líquida) | Melhoram ou pioram conforme os créditos que você aproveita e o quanto repassa ao preço |
+| Margem e markup | O preço precisa ser recalculado, separando tributo de receita |
+| ROE, ROA, ROCE, ROIC | Acompanham o lucro; créditos acumulados e mais capital de giro aumentam a base |
+| Liquidez | Com o split payment, o tributo deixa de passar pelo caixa |
+| Dívida/EBITDA e Dívida/PL | Pioram se o EBITDA cair ou se faltar caixa e for preciso tomar crédito |
+| Payout e dividend yield | Dependem do lucro; a tributação de dividendos vem da reforma da renda |
+
+Nos custos, a pergunta passa a ser **se gera crédito**. Matéria-prima, energia e serviços de fornecedores tendem a gerar; folha de pagamento não.
+
+Exemplo com margem e markup: Empresa de serviços no Lucro Presumido, preço de R$ 3.000, custo de R$ 2.000 só com folha (sem créditos). Comparei PIS/Cofins de 3,65% com CBS de 10,4% e deixei o ISS de fora.
+
+| Cenário | Receita líquida | Lucro | Margem | Markup |
+|---|---|---|---|---|
+| Hoje | R$ 2.890,50 | R$ 890,50 | 30,8% | 44,5% |
+| CBS sem mudar o preço | R$ 2.717,39 | R$ 717,39 | 26,4% | 35,9% |
+| CBS com preço de R$ 3.191,11 | R$ 2.890,50 | R$ 890,50 | 30,8% | 44,5% |
+
+Para manter o lucro, o preço subiria cerca de 6,4%. Uma empresa com muitas compras creditáveis pode ter resultado bem diferente.
+
+Cenários para juros e amortização
+
+1. **Base:** repasse integral ao preço e créditos aproveitados.
+2. **Sem repasse:** quanto a margem cai e se o caixa ainda paga as parcelas.
+3. **Caixa apertado:** split payment e demora para usar créditos.
+4. **Estresse:** vendas menores e juros maiores ao mesmo tempo.
+5. **Amortização antecipada:** compare o custo da dívida com o retorno do dinheiro usado em outra coisa, mantendo uma reserva.
+
+Em cada um, acompanhe a cobertura do serviço da dívida (caixa disponível ÷ juros + amortização). Abaixo de 1, o caixa do período não paga a dívida.
+
+Na escolha do sistema, para R$ 100 mil em 12 meses a 1,5% ao mês:
+
+| Sistema | Primeira parcela | Juros totais |
+|---|---|---|
+| SAC | R$ 9.833,33 | R$ 9.750,00 |
+| Price | R$ 9.168,00 | cerca de R$ 10.016 |
+
+O SAC paga menos juros, mas exige mais caixa no começo.
+
+**Um erro na primeira imagem:** o índice de alavancagem está invertido. O usual é **Dívida Líquida ÷ EBITDA**, em que quanto maior o número, mais endividada a empresa.
+
+Isto é uma simulação didática, não uma recomendação contábil ou financeira. Com o regime tributário, os custos e as dívidas reais, posso montar esses cenários em uma planilha.
+
 <table>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/4a100177-ce0b-4487-a4a2-63cd7b837045"></td>
